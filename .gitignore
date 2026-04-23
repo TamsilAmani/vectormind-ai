@@ -1,0 +1,9 @@
+# Ignore everything
+*
+
+# But not these:
+!app/
+!app/**
+!README.md
+!.gitignore
+!requirements.txt
